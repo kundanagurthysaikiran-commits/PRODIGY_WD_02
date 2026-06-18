@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#4e54c8,#8f94fb);
+}
+
+.container{
+    width:90%;
+    max-width:500px;
+}
+
+.stopwatch{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.stopwatch h1{
+    margin-bottom:20px;
+    color:#333;
+}
+
+#display{
+    font-size:3rem;
+    font-weight:bold;
+    margin:20px 0;
+    color:#4e54c8;
+}
+
+.buttons{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    color:white;
+    font-size:16px;
+    transition:0.3s;
+}
+
+#startBtn{
+    background:#28a745;
+}
+
+#pauseBtn{
+    background:#ffc107;
+    color:black;
+}
+
+#resetBtn{
+    background:#dc3545;
+}
+
+#lapBtn{
+    background:#007bff;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    opacity:0.9;
+}
+
+.lap-container{
+    margin-top:25px;
+    max-height:250px;
+    overflow-y:auto;
+}
+
+.lap-container h2{
+    margin-bottom:10px;
+    color:#333;
+}
+
+#laps{
+    list-style:none;
+}
+
+#laps li{
+    background:#f4f4f4;
+    padding:10px;
+    margin:5px 0;
+    border-radius:8px;
+    font-weight:500;
+}
+
+@media(max-width:500px){
+
+    #display{
+        font-size:2.2rem;
+    }
+
+    button{
+        width:100%;
+    }
+}
